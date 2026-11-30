@@ -29,6 +29,9 @@ uv run sqrt.py
 | [03-2](03-2/) | 0.1 + 0.2는 왜 0.3이 아닐까? — 이진수 · 실수 64비트 속 | bits.py · chosung.py · fracbin.py · tobin.py |
 | [03-3](03-3/) | √54321, 5억 번 vs 31번 — 근사 · 이분 탐색 · 실수의 벽 | approx.py · bisect.py · frombin.py · sqrt_bisect.py |
 | [03-4](03-4/) | √2, 39번 vs 5번 — 뉴턴법 · 03단원 제곱근 계산기 완성 | guesser.py · newton.py · sqrt.py |
+| [04-1](04-1/) | 복사한 30줄, 다른 건 5줄 — 함수 def · return · None · docstring | cbrt.py · roots.py |
+| [04-2](04-2/) | 같은 x, 값이 둘? — 스코프 · LEGB · 기본값 · 키워드 인자 | charcount.py · leap.py · roots2.py · scope.py |
+| [04-3](04-3/) | 함수를 값처럼 넘기기 — lambda · 함수를 돌려주는 함수 · 04단원 글 통계 도구 완성 | between.py · passfn.py · solve.py · textstat.py |
 
 ## 라이선스
 
