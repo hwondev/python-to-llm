@@ -38,6 +38,9 @@ uv run sqrt.py
 | [06-1](06-1/) | 1900년이 윤년? — 테스트 첫걸음 · 리스트 컴프리헨션 · assert · pytest | pick2.py · squares.py · leap.py · test_leap.py |
 | [06-2](06-2/) | 에러는 아래에서부터 — Traceback 읽기 · try · except · raise | avg.py · avg2.py · calc.py · ask.py · stats.py · test_stats.py |
 | [06-3](06-3/) | 에러 없이 틀린 답 잡기 — print · pdb · __name__ · 이름 생성기 테스트 | range.py · biggest.py · count_b.py · whoami.py · bigram.py · test_bigram.py · test_bugs.py |
+| [07-1](07-1/) | 33글자를 한 번에 세기 — 딕셔너리 · get · items · 튜플 키 | count_char.py · test_count_char.py · freq.py · pairs.py |
+| [07-2](07-2/) | 딕셔너리가 빠른 비밀 — hash() · 해시 표 직접 만들기 · 충돌 · 바뀌는 키 | word_count.py · test_word_count.py · speed.py · mytable.py |
+| [07-3](07-3/) | 문장 20개로 새 문장 짓기 — 낱말 바이그램 문장 생성기 · 07단원 완성 | word_pairs.py · sentences.py · wordgram.py · vocab.py · 테스트 2개 |
 
 ## 라이선스
 
