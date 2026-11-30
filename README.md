@@ -1,0 +1,37 @@
+# 파이썬부터 LLM까지 — 편별 코드
+
+유튜브 채널 **AI코더**의 강좌 「🐍 파이썬부터 LLM까지 — AI 개발자 되기」에서 쓰는 코드예요. 편마다 폴더 하나이고, 영상 속 화면 코드는 이 파일들을 그대로 보여 줘요.
+
+- 채널: https://www.youtube.com/channel/UCp-5TJnwr1JWpp0HnBQCyZw
+- 새 편: 매주 월 · 목 · 금 10:00
+
+## 실행하기
+
+영상과 같은 환경은 [uv](https://docs.astral.sh/uv/) 0.13.10 · Python 3.12예요. 설치는 01-1편에서 같이 해요.
+
+```bash
+git clone https://github.com/hwondev/python-to-llm.git
+cd python-to-llm/03-4
+uv run sqrt.py
+```
+
+## 편 목록
+
+| 편 | 제목 | 파일 |
+|---|---|---|
+| [01-1](01-1/) | 코딩 처음이어도 OK — 파이썬 설치와 첫 실행 (uv · Python 3.12) | hello.py |
+| [01-2](01-2/) | 25를 넣었는데 252525…? 파이썬 값 · 변수 · 타입과 input 함정 (섭씨 → 화씨) | hello.py · temp.py |
+| [01-3](01-3/) | 파이썬 속을 열어 보면 — dis로 바이트코드 보기 · f-string · 단위 변환기 완성 | convert.py · f2c.py |
+| [02-1](02-1/) | 컴퓨터에게 판단시키기 — 비교 · 참과 거짓 · and · or · not · if · elif | convert.py · even.py · grade.py · grade_bad.py · grade_ifs.py · judge.py · name.py · ride.py · ride_and.py |
+| [02-2](02-2/) | 맞힐 때까지 반복하기 — while · break · continue · 콜라츠 | collatz.py · count.py · double.py · guess2.py · leap.py · leap2.py · total.py |
+| [02-3](02-3/) | 숫자 맞히기 완성 — for · range · random · 기회는 왜 7번? | collatz.py · dice.py · guess.py · guess_cont.py · gugu.py · prime.py · sum100.py · sum_for.py |
+| [03-1](03-1/) | 한글은 몇 글자일까? — 문자열 인덱스 · 슬라이스 · 추측하고 확인하기 | cube.py · guess.py · hangul.py |
+| [03-2](03-2/) | 0.1 + 0.2는 왜 0.3이 아닐까? — 이진수 · 실수 64비트 속 | bits.py · chosung.py · fracbin.py · tobin.py |
+| [03-3](03-3/) | √54321, 5억 번 vs 31번 — 근사 · 이분 탐색 · 실수의 벽 | approx.py · bisect.py · frombin.py · sqrt_bisect.py |
+| [03-4](03-4/) | √2, 39번 vs 5번 — 뉴턴법 · 03단원 제곱근 계산기 완성 | guesser.py · newton.py · sqrt.py |
+
+## 라이선스
+
+코드는 [MIT License](LICENSE)로 자유롭게 쓰셔도 돼요.
+
+※ MIT · MIT OpenCourseWare와 관계없는 독립 강좌예요. 공개 강의의 주제 순서만 참고했고 설명 · 그림 · 코드는 새로 만들었어요.
