@@ -41,6 +41,8 @@ uv run sqrt.py
 | [07-1](07-1/) | 33글자를 한 번에 세기 — 딕셔너리 · get · items · 튜플 키 | count_char.py · test_count_char.py · freq.py · pairs.py |
 | [07-2](07-2/) | 딕셔너리가 빠른 비밀 — hash() · 해시 표 직접 만들기 · 충돌 · 바뀌는 키 | word_count.py · test_word_count.py · speed.py · mytable.py |
 | [07-3](07-3/) | 문장 20개로 새 문장 짓기 — 낱말 바이그램 문장 생성기 · 07단원 완성 | word_pairs.py · sentences.py · wordgram.py · vocab.py · 테스트 2개 |
+| [08-1](08-1/) | 자기를 부르는 함수 — 재귀 · 바닥 조건 · 콜 스택 · RecursionError | countdown.py · fact.py · trace.py · stack.py · forever.py · total.py · nested.py · test_recur.py |
+| [08-2](08-2/) | 같은 계산을 7,873배 빠르게 — 하노이 탑 · 피보나치 · 메모이제이션 · cache | reverse.py · hanoi.py · moves.py · fib.py · fib_memo.py · fib_loop.py · fib_cache.py · speed.py · 테스트 2개 |
 
 ## 라이선스
 
