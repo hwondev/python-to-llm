@@ -35,6 +35,9 @@ uv run sqrt.py
 | [05-1](05-1/) | return 한 번에 값 셋 — 튜플 · 리스트 · 바꿀 수 있는 것과 없는 것 | batchim.py · names.py · split.py |
 | [05-2](05-2/) | b에 붙였는데 a가 바뀌었다? — 가변성 · aliasing · 얕은 복사 · 깊은 복사 | bag.py · calls.py · grow.py · table.py |
 | [05-3](05-3/) | 이름 60개로 만든 첫 언어 모델 — 글자 바이그램 이름 생성기 · 05단원 완성 | bigram.py · table.py |
+| [06-1](06-1/) | 1900년이 윤년? — 테스트 첫걸음 · 리스트 컴프리헨션 · assert · pytest | pick2.py · squares.py · leap.py · test_leap.py |
+| [06-2](06-2/) | 에러는 아래에서부터 — Traceback 읽기 · try · except · raise | avg.py · avg2.py · calc.py · ask.py · stats.py · test_stats.py |
+| [06-3](06-3/) | 에러 없이 틀린 답 잡기 — print · pdb · __name__ · 이름 생성기 테스트 | range.py · biggest.py · count_b.py · whoami.py · bigram.py · test_bigram.py · test_bugs.py |
 
 ## 라이선스
 
