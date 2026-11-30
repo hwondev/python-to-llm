@@ -34,6 +34,7 @@ uv run sqrt.py
 | [04-3](04-3/) | 함수를 값처럼 넘기기 — lambda · 함수를 돌려주는 함수 · 04단원 글 통계 도구 완성 | between.py · passfn.py · solve.py · textstat.py |
 | [05-1](05-1/) | return 한 번에 값 셋 — 튜플 · 리스트 · 바꿀 수 있는 것과 없는 것 | batchim.py · names.py · split.py |
 | [05-2](05-2/) | b에 붙였는데 a가 바뀌었다? — 가변성 · aliasing · 얕은 복사 · 깊은 복사 | bag.py · calls.py · grow.py · table.py |
+| [05-3](05-3/) | 이름 60개로 만든 첫 언어 모델 — 글자 바이그램 이름 생성기 · 05단원 완성 | bigram.py · table.py |
 
 ## 라이선스
 
