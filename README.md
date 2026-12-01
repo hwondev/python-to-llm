@@ -73,6 +73,7 @@ uv run sqrt.py
 | [14-5](14-5/) | 숫자 15%로 그림 한 장 — 저랭크 어림 · 그림 압축 · 조각 k개 | picture.py · png.py · compress.py · sv.py · 테스트 5개 |
 | [14-6](14-6/) | 단어 여덟 개, 지도 한 장 — 주성분 분석 PCA · 평균 빼고 SVD · 단어 지도 | words.py · pca.py · wordmap.py · 테스트 5개 |
 | [15-1](15-1/) | 간격을 줄이면 순간이 보여요 — 미분 · 변화율 · 전진 차분 | speed.py · diff.py · check.py · error.py · 테스트 5개 |
+| [15-2](15-2/) | 앞뒤로 재면 오차가 백 배 줄어요 — 테일러 급수 · 중심 차분 · 오차의 차수 | taylor.py · sine.py · order.py · 테스트 5개 |
 
 ## 라이선스
 
