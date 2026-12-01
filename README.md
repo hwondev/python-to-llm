@@ -69,6 +69,8 @@ uv run sqrt.py
 | [14-1](14-1/) | 방향이 그대로인 벡터 — 고유값 · 고유벡터 · eig와 eigh · 14단원 시작 | stay.py · eig.py · powers.py · 테스트 5개 |
 | [14-2](14-2/) | 곱하기만 되풀이했더니 — 거듭제곱법 · 수렴 빠르기 · 페이지 순위 | pm.py · speed.py · rank.py · big.py · 테스트 5개 |
 | [14-3](14-3/) | 고유값만 거듭제곱하면 — 대각화 · 대칭 행렬 · 피보나치 | diag.py · powers.py · sym.py · fib.py · 테스트 4개 |
+| [14-4](14-4/) | 원이 타원이 될 때 — 특잇값 분해 SVD · U Σ Vᵀ · 조각으로 더하기 | ellipse.py · svd.py · shapes.py · pieces.py · 테스트 5개 |
+| [14-5](14-5/) | 숫자 15%로 그림 한 장 — 저랭크 어림 · 그림 압축 · 조각 k개 | picture.py · png.py · compress.py · sv.py · 테스트 5개 |
 
 ## 라이선스
 
