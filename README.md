@@ -52,6 +52,8 @@ uv run sqrt.py
 | [10-2](10-2/) | 백만 개에서 스무 걸음 — 빅오 · O(n²) · 리스트 vs 딕셔너리 · 이진 탐색 O(log n) | search.py · dup.py · steps_table.py · dup_time.py · 테스트 3개 |
 | [10-3](10-3/) | 같은 정렬, 다른 빅오 — 선택 정렬 O(n²) · 병합 정렬 O(n log n) · sorted는 왜 빠를까 | selection.py · merge.py · sort_time.py · 테스트 5개 |
 | [10-4](10-4/) | 시간이 새는 곳 찾기 — cProfile 프로파일러 · 측정표 완성 · 왜 NumPy일까 · 1부 마무리 | insertion.py · profile_mm.py · profile_sort.py · fast.py · 테스트 5개 |
+| [11-1](11-1/) | 같은 덧셈, 아흔여섯 배 — NumPy 첫 배열 · 칸마다 계산 · dtype · 메모리 한 줄 | merge_fast.py · mem.py · speed.py · 테스트 5개 |
+| [11-2](11-2/) | 에러 없이 틀린 답 — NumPy dtype · 정수 넘침 · float32 · astype · reshape · strides | sumsq.py · overflow.py · sizes.py · 테스트 5개 |
 
 ## 라이선스
 
