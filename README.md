@@ -44,6 +44,10 @@ uv run sqrt.py
 | [08-1](08-1/) | 자기를 부르는 함수 — 재귀 · 바닥 조건 · 콜 스택 · RecursionError | countdown.py · fact.py · trace.py · stack.py · forever.py · total.py · nested.py · test_recur.py |
 | [08-2](08-2/) | 같은 계산을 7,873배 빠르게 — 하노이 탑 · 피보나치 · 메모이제이션 · cache | reverse.py · hanoi.py · moves.py · fib.py · fib_memo.py · fib_loop.py · fib_cache.py · speed.py · 테스트 2개 |
 | [08-3](08-3/) | 폴더 속 폴더를 끝까지 — 재귀로 폴더 트리 · pathlib · 세기 · 찾기 · 08단원 완성 | flatten.py · tree1.py · tree.py · count.py · find.py · sample 폴더 · 테스트 2개 |
+| [09-1](09-1/) | 나만의 자료형 만들기 — 클래스 · __init__ · self · 메서드로 Vector 만들기 · 09단원 시작 | deepest.py · deepest_if.py · tuple_way.py · empty.py · vector.py · me.py · noself.py · forgot.py · 테스트 5개 |
+| [09-2](09-2/) | 기호에 숨은 메서드 — 매직 메서드로 + · * · @ · == 붙이기 · 몇 칸이든 Vector · dataclass | vec2.py · vector.py · no_rmul.py · point.py · 테스트 4개 |
+| [09-3](09-3/) | 같은 코드는 한 번만 — 상속으로 신경망 층 만들기 · super() · ReLU · Chain | vector.py · before.py · layers.py · nosuper.py · 테스트 5개 |
+| [09-4](09-4/) | 직선 너머의 문제 XOR — 행렬 · M @ v · 전치 · Linear 층 · 09단원 완성 | matrix.py · layers.py · xor.py · 테스트 6개 |
 
 ## 라이선스
 
