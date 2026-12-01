@@ -54,6 +54,8 @@ uv run sqrt.py
 | [10-4](10-4/) | 시간이 새는 곳 찾기 — cProfile 프로파일러 · 측정표 완성 · 왜 NumPy일까 · 1부 마무리 | insertion.py · profile_mm.py · profile_sort.py · fast.py · 테스트 5개 |
 | [11-1](11-1/) | 같은 덧셈, 아흔여섯 배 — NumPy 첫 배열 · 칸마다 계산 · dtype · 메모리 한 줄 | merge_fast.py · mem.py · speed.py · 테스트 5개 |
 | [11-2](11-2/) | 에러 없이 틀린 답 — NumPy dtype · 정수 넘침 · float32 · astype · reshape · strides | sumsq.py · overflow.py · sizes.py · 테스트 5개 |
+| [11-3](11-3/) | 자르기만 했는데 원본이 바뀌어요 — NumPy 뷰와 복사 · shares_memory · 전치 .T · 팬시 인덱싱 · copy | brighten.py · slice_time.py · t_time.py · 테스트 6개 |
+| [11-4](11-4/) | 네 칸은 되고 세 칸은 안 돼요 — NumPy 브로드캐스팅 · 규칙 · None · keepdims · 배치 Linear | flip.py · batch_time.py · 테스트 6개 |
 
 ## 라이선스
 
