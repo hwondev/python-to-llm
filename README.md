@@ -80,6 +80,7 @@ uv run sqrt.py
 | [16-2](16-2/) | 가장 가파른 길은 하나예요 — 방향 미분 · 그래디언트의 방향 · 등고선 | direction.py · steep.py · contour.py · 테스트 5개 |
 | [16-3](16-3/) | 출력이 여러 개면 행렬이 돼요 — 야코비안 · 선형 근사 · 연쇄 법칙 | jacobian.py · linear.py · chain.py · 테스트 5개 |
 | [16-4](16-4/) | 공식으로 한 번에 미분해요 — 행렬 미분 공식 · 수치 미분으로 확인하기 | formulas.py · check.py · lsq.py · 테스트 5개 |
+| [16-5](16-5/) | 틀린 공식은 숫자가 잡아내요 — 소프트맥스 · 교차 엔트로피 · 그래디언트 확인 도구 | softmax.py · loss.py · gradcheck.py · 테스트 5개 |
 
 ## 라이선스
 
