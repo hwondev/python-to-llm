@@ -48,6 +48,10 @@ uv run sqrt.py
 | [09-2](09-2/) | 기호에 숨은 메서드 — 매직 메서드로 + · * · @ · == 붙이기 · 몇 칸이든 Vector · dataclass | vec2.py · vector.py · no_rmul.py · point.py · 테스트 4개 |
 | [09-3](09-3/) | 같은 코드는 한 번만 — 상속으로 신경망 층 만들기 · super() · ReLU · Chain | vector.py · before.py · layers.py · nosuper.py · 테스트 5개 |
 | [09-4](09-4/) | 직선 너머의 문제 XOR — 행렬 · M @ v · 전치 · Linear 층 · 09단원 완성 | matrix.py · layers.py · xor.py · 테스트 6개 |
+| [10-1](10-1/) | 두 배 크면 일곱 배 느려요 — perf_counter · timeit으로 행렬 곱 시간 재기 · 10단원 시작 | stopwatch.py · best.py · matmul_time.py · 테스트 3개 |
+| [10-2](10-2/) | 백만 개에서 스무 걸음 — 빅오 · O(n²) · 리스트 vs 딕셔너리 · 이진 탐색 O(log n) | search.py · dup.py · steps_table.py · dup_time.py · 테스트 3개 |
+| [10-3](10-3/) | 같은 정렬, 다른 빅오 — 선택 정렬 O(n²) · 병합 정렬 O(n log n) · sorted는 왜 빠를까 | selection.py · merge.py · sort_time.py · 테스트 5개 |
+| [10-4](10-4/) | 시간이 새는 곳 찾기 — cProfile 프로파일러 · 측정표 완성 · 왜 NumPy일까 · 1부 마무리 | insertion.py · profile_mm.py · profile_sort.py · fast.py · 테스트 5개 |
 
 ## 라이선스
 
