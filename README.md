@@ -63,6 +63,9 @@ uv run sqrt.py
 | [12-4](12-4/) | 역행렬로 풀면 어긋나요 — A = LU · 역행렬 · inv vs solve · 12단원 마무리 | lu.py · many_b.py · inv_vs_solve.py · 테스트 4개 |
 | [13-1](13-1/) | 닿는 b, 닿지 않는 b — 열공간 · 영공간 · 랭크 · 13단원 시작 | many.py · rank.py · reach.py · 테스트 5개 |
 | [13-2](13-2/) | 같은 숫자, 두 번의 직각 — 네 부분공간 · 직교 · 왼쪽 영공간 · rref | orth.py · null.py · spaces.py · 테스트 4개 |
+| [13-3](13-3/) | 닿지 않으면, 그림자로 — 사영 · 정규방정식 · 가장 가까운 점 | proj.py · line.py · plane.py · 테스트 5개 |
+| [13-4](13-4/) | 점 세 개, 직선 하나 — 최소제곱 · 직선 맞추기 · 곡선 맞추기 | fit.py · three.py · noisy.py · curve.py · 테스트 5개 |
+| [13-5](13-5/) | 직각으로 세우면, 흔들리지 않아요 — 그람 슈미트 · QR · 13단원 마무리 | gs.py · ortho.py · stable.py · 테스트 4개 |
 
 ## 라이선스
 
