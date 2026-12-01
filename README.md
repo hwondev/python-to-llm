@@ -57,6 +57,7 @@ uv run sqrt.py
 | [11-3](11-3/) | 자르기만 했는데 원본이 바뀌어요 — NumPy 뷰와 복사 · shares_memory · 전치 .T · 팬시 인덱싱 · copy | brighten.py · slice_time.py · t_time.py · 테스트 6개 |
 | [11-4](11-4/) | 네 칸은 되고 세 칸은 안 돼요 — NumPy 브로드캐스팅 · 규칙 · None · keepdims · 배치 Linear | flip.py · batch_time.py · 테스트 6개 |
 | [11-5](11-5/) | 같은 행렬 곱, 이천팔백 배 — 리스트 vs NumPy · BLAS · float32 · 크기별 측정 · 11단원 마무리 | rows.py · mm_compare.py · big.py · sizes.py · 테스트 4개 |
+| [12-1](12-1/) | 하나의 행렬 곱, 네 가지 얼굴 — 행 그림 · 열 그림 · 내적 · 바깥곱 · 12단원 선형대수 시작 | colsum.py · faces.py · faces_time.py · 테스트 6개 |
 
 ## 라이선스
 
