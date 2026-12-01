@@ -61,6 +61,8 @@ uv run sqrt.py
 | [12-2](12-2/) | 못 찾은 걸까, 없는 걸까 — 연립방정식의 그림 · 답 하나 · 없음 · 끝없이 · np.linalg.solve | brute.py · cases.py · grow.py · 테스트 4개 |
 | [12-3](12-3/) | 줄 하나 안 바꿨더니 — 소거를 직접 · 피벗 · 뒤로 대입 · 줄 바꾸기 · n³ | classify.py · elim.py · naive.py · swap.py · count.py · 테스트 5개 |
 | [12-4](12-4/) | 역행렬로 풀면 어긋나요 — A = LU · 역행렬 · inv vs solve · 12단원 마무리 | lu.py · many_b.py · inv_vs_solve.py · 테스트 4개 |
+| [13-1](13-1/) | 닿는 b, 닿지 않는 b — 열공간 · 영공간 · 랭크 · 13단원 시작 | many.py · rank.py · reach.py · 테스트 5개 |
+| [13-2](13-2/) | 같은 숫자, 두 번의 직각 — 네 부분공간 · 직교 · 왼쪽 영공간 · rref | orth.py · null.py · spaces.py · 테스트 4개 |
 
 ## 라이선스
 
