@@ -58,6 +58,9 @@ uv run sqrt.py
 | [11-4](11-4/) | 네 칸은 되고 세 칸은 안 돼요 — NumPy 브로드캐스팅 · 규칙 · None · keepdims · 배치 Linear | flip.py · batch_time.py · 테스트 6개 |
 | [11-5](11-5/) | 같은 행렬 곱, 이천팔백 배 — 리스트 vs NumPy · BLAS · float32 · 크기별 측정 · 11단원 마무리 | rows.py · mm_compare.py · big.py · sizes.py · 테스트 4개 |
 | [12-1](12-1/) | 하나의 행렬 곱, 네 가지 얼굴 — 행 그림 · 열 그림 · 내적 · 바깥곱 · 12단원 선형대수 시작 | colsum.py · faces.py · faces_time.py · 테스트 6개 |
+| [12-2](12-2/) | 못 찾은 걸까, 없는 걸까 — 연립방정식의 그림 · 답 하나 · 없음 · 끝없이 · np.linalg.solve | brute.py · cases.py · grow.py · 테스트 4개 |
+| [12-3](12-3/) | 줄 하나 안 바꿨더니 — 소거를 직접 · 피벗 · 뒤로 대입 · 줄 바꾸기 · n³ | classify.py · elim.py · naive.py · swap.py · count.py · 테스트 5개 |
+| [12-4](12-4/) | 역행렬로 풀면 어긋나요 — A = LU · 역행렬 · inv vs solve · 12단원 마무리 | lu.py · many_b.py · inv_vs_solve.py · 테스트 4개 |
 
 ## 라이선스
 
