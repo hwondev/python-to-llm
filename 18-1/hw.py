@@ -42,5 +42,5 @@ if __name__ == "__main__":
         a = "스팸" if classify(text)["스팸"] > 0.5 else "정상"
         b = log_pick(text)
         same += a == b
-        print(f"② 곱하기 {a}  로그 {b}  {text}")
+        print(f"③ 곱하기 {a}  로그 {b}  {text}")
     print(f"   같은 답 {same}/{len(test)}")
