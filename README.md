@@ -91,6 +91,7 @@ uv run sqrt.py
 | [18-3](18-3/) | 백 번 중 95번 잡는 범위 — 신뢰구간 · 표준오차 · 평균 ± 2 s/√n | ci.py · one.py · many.py · cover.py · 테스트 4개 |
 | [18-4](18-4/) | 더 좋은 모델이 세 번에 한 번 못 이겨요 — 두 방법 비교 도구 · 차이 ± 신뢰구간 | compare.py · luck.py · grow.py · same.py · 테스트 4개 |
 | [19-1](19-1/) | 앞면 7번이면 p는 0.7 — 최대우도 · 로그 가능도 · 손실 | like.py · grid.py · big.py · nll.py · first.py · 테스트 4개 |
+| [19-2](19-2/) | 손실의 바닥이 곧 엔트로피 — 놀람 · 내트와 비트 · 맞히기 어려운 정도 | surprise.py · entropy.py · floor.py · sim.py · 테스트 4개 |
 
 ## 라이선스
 
