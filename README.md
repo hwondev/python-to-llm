@@ -104,6 +104,7 @@ uv run sqrt.py
 | [21-2](21-2/) | 묶고 합치기를 직접 — group · join · 합 vs 평균 · 두 달 매출 | table.py(group · join) · sales.py · 테스트 5개 |
 | [21-3](21-3/) | 시험 오차 0.00잔의 함정 — 빈칸 빼기 · 채우기 · 데이터 누수 | fill.py(fill_mean · fill_by) · leak.py(fit · rmse) · 테스트 5개 |
 | [21-4](21-4/) | 두 달 기록을 리포트 한 장으로 — 기온 구간 · 한 도마다 · 특징 X와 타깃 y | report.py · xy.py · 테스트 5개 |
+| [22-1](22-1/) | 특징 둘로 숨긴 규칙 다시 찾기 — 다중 선형 회귀 · 1 열 붙이기 · 기울기 읽기 | linreg.py · compare.py · 테스트 5개 |
 
 ## 라이선스
 
