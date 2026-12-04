@@ -115,6 +115,7 @@ uv run sqrt.py
 | [23-4](23-4/) | 정확도 78%의 함정 — 정밀도 · 재현율 · TP FP FN TN · 기준 바꾸기 | cvpred.py · pr.py · busy.py · cut.py · 테스트 6개 |
 | [23-5](23-5/) | 기준 없이 모델 견주기 — ROC 곡선 · TPR FPR · 곡선 아래 넓이 AUC | roc.py · curve.py · features.py · 테스트 5개 |
 | [24-1](24-1/) | 가장 비슷한 다섯 날 — k-최근접 이웃 · 거리 · 표준화 · k 고르기 | knn.py · nearest.py · choose_k.py · 테스트 5개 |
+| [24-2](24-2/) | 좋은 질문 재기 — 결정 트리 ① · 엔트로피 · 정보 이득 · 자르는 자리 | impurity.py · question.py · stump.py · 테스트 5개 |
 
 ## 라이선스
 
