@@ -121,6 +121,7 @@ uv run sqrt.py
 | [24-5](24-5/) | 틀린 날에 무게를 — 부스팅 · 무게 · 목소리 · 24단원 정리 | boost.py · rounds.py · steps.py · unit.py · 테스트 5개 |
 | [25-1](25-1/) | 가장 넓은 길 — 마진 · 서포트 벡터 · SVM의 첫 생각 | street.py · jitter.py · margin.py · widest.py · 테스트 5개 |
 | [25-2](25-2/) | 라그랑주 승수 — 가장 넓은 길을 식으로 풀기 · SVM 둘째 | lagrange.py · two.py · kkt.py · 테스트 5개 |
+| [25-3](25-3/) | 커널 트릭 — 직선으로 못 가르는 데이터 가르기 · SVM 셋째 | lift.py · kernel.py · ksvm.py · ring.py · 테스트 5개 |
 
 ## 라이선스
 
