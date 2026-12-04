@@ -11,7 +11,7 @@ if __name__ == "__main__":
     X, y = make_xy(t, "americano")
     Z, mu, sd = standardize(X)
     B = add_ones(Z)
-    for lr in (0.5, 0.8):                                   # ① 한계 0.78 아래와 위
+    for lr in (0.5, 0.8):                                   # ① 한계 0.7778 아래와 위
         c = gd(B, y, lr, 10)
         print(f"① 학습률 {lr}  10걸음  표준화 {np.round(c, 2)}  손실 {mse(c, B, y):.2f}")
     F = X.copy()
