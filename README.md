@@ -102,6 +102,7 @@ uv run sqrt.py
 | [20-5](20-5/) | Adam을 직접 만들어요 — 조건수 1000에서도 158걸음 · 방향마다 걸음 크기 · 20단원 정리 | adam.py · race.py · 테스트 4개 |
 | [21-1](21-1/) | 표 데이터를 직접 다뤄요 — CSV 읽기 · 열마다 배열 · 빈칸 nan · 줄 고르기 | make_cafe.py · table.py · cafe.py · 테스트 5개 |
 | [21-2](21-2/) | 묶고 합치기를 직접 — group · join · 합 vs 평균 · 두 달 매출 | table.py(group · join) · sales.py · 테스트 5개 |
+| [21-3](21-3/) | 시험 오차 0.00잔의 함정 — 빈칸 빼기 · 채우기 · 데이터 누수 | fill.py(fill_mean · fill_by) · leak.py(fit · rmse) · 테스트 5개 |
 
 ## 라이선스
 
