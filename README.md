@@ -94,6 +94,7 @@ uv run sqrt.py
 | [19-2](19-2/) | 손실의 바닥이 곧 엔트로피 — 놀람 · 내트와 비트 · 맞히기 어려운 정도 | surprise.py · entropy.py · floor.py · sim.py · 테스트 4개 |
 | [19-3](19-3/) | 지난 편 손실의 진짜 이름 — 교차 엔트로피 · 데이터로 재기 · 확률 0의 함정 | cross.py · loss.py · mean.py · zero.py · 테스트 4개 |
 | [19-4](19-4/) | 틀린 믿음의 벌점 — KL 발산 · 두 방향 · 학습은 KL 줄이기 | kl.py · both.py · learn.py · 테스트 4개 |
+| [19-5](19-5/) | 이름 모델 채점표 — 평균 놀람 · 퍼플렉서티 · 처음 보는 이름으로 재기 | bigram.py · score.py · split.py · 테스트 4개 |
 
 ## 라이선스
 
