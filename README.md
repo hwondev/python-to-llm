@@ -118,6 +118,7 @@ uv run sqrt.py
 | [24-2](24-2/) | 좋은 질문 재기 — 결정 트리 ① · 엔트로피 · 정보 이득 · 자르는 자리 | impurity.py · question.py · stump.py · 테스트 5개 |
 | [24-3](24-3/) | 질문을 거듭하면 — 결정 트리 ② · 재귀로 키우기 · 깊이 · 과적합 | tree.py · grow.py · depth.py · 테스트 5개 |
 | [24-4](24-4/) | 나무 여럿의 평균 — 랜덤 포레스트 · 부트스트랩 · 배깅 | forest.py · shake.py · many.py · 테스트 5개 |
+| [24-5](24-5/) | 틀린 날에 무게를 — 부스팅 · 무게 · 목소리 · 24단원 정리 | boost.py · rounds.py · steps.py · unit.py · 테스트 5개 |
 
 ## 라이선스
 
