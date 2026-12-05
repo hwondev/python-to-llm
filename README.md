@@ -126,6 +126,7 @@ uv run sqrt.py
 | [26-1](26-1/) | 정답 없이 묶기 — k-means를 넘파이로 · 붙이기와 옮기기 | customers.py · look.py · kmeans.py · steps.py · groups.py · 테스트 5개 |
 | [26-2](26-2/) | k는 몇 개? 시작점이 답을 바꿔요 — 팔꿈치 방법 · 여러 번 돌리기 | elbow.py · shop2.py · seeds.py · start.py · restart.py · 테스트 5개 |
 | [26-3](26-3/) | 18분 손님은 어느 무리? 부드럽게 묶는 EM — 책임 · 가우스 혼합 | stay.py · bars.py · hard.py · em.py · fit.py · soft.py · shrink.py · 테스트 6개 |
+| [26-4](26-4/) | 후기 12개, 왜 긴 글끼리 묶였을까? TF-IDF로 주제대로 묶기 — 낱말 주머니 · 코사인 | docs.py · text.py · bag.py · raw.py · weigh.py · topics.py · newdoc.py · 테스트 6개 |
 
 ## 라이선스
 
