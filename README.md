@@ -123,6 +123,7 @@ uv run sqrt.py
 | [25-2](25-2/) | 라그랑주 승수 — 가장 넓은 길을 식으로 풀기 · SVM 둘째 | lagrange.py · two.py · kkt.py · 테스트 5개 |
 | [25-3](25-3/) | 커널 트릭 — 직선으로 못 가르는 데이터 가르기 · SVM 셋째 | lift.py · kernel.py · ksvm.py · ring.py · 테스트 5개 |
 | [25-4](25-4/) | 분류 경계 지도 그리기 — 이차 커널 · 가우스 커널 · SVM 넷째 | grid.py · shapes.py · kernels.py · gamma.py · 테스트 5개 |
+| [26-1](26-1/) | 정답 없이 묶기 — k-means를 넘파이로 · 붙이기와 옮기기 | customers.py · look.py · kmeans.py · steps.py · groups.py · 테스트 5개 |
 
 ## 라이선스
 
