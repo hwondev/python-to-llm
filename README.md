@@ -129,6 +129,7 @@ uv run sqrt.py
 | [26-4](26-4/) | 후기 12개, 왜 긴 글끼리 묶였을까? TF-IDF로 주제대로 묶기 — 낱말 주머니 · 코사인 | docs.py · text.py · bag.py · raw.py · weigh.py · topics.py · newdoc.py · 테스트 6개 |
 | [27-1](27-1/) | 미분을 거꾸로 전하면 24가 나와요 — 계산 그래프 · 연쇄 법칙 · 역전파 첫걸음 | value.py · graph.py · nudge.py · chain.py · order.py · 테스트 6개 |
 | [27-2](27-2/) | 백워드 버튼 하나로 미분 끝 — 위상 정렬 · backward · 점 세 개 학습 | value.py(topo · backward) · topo.py · auto.py · fit.py · 테스트 6개 |
+| [27-3](27-3/) | 숫자와 섞고 거듭제곱 · 나누기 · tanh까지 — 계산 늘리기 · grad 검사 | value.py(wrap · __radd__ · __pow__ · __truediv__ · tanh) · mix.py · power.py · tanh.py · neuron.py · check.py · short.py · 테스트 6개 |
 
 ## 라이선스
 
