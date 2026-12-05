@@ -124,6 +124,7 @@ uv run sqrt.py
 | [25-3](25-3/) | 커널 트릭 — 직선으로 못 가르는 데이터 가르기 · SVM 셋째 | lift.py · kernel.py · ksvm.py · ring.py · 테스트 5개 |
 | [25-4](25-4/) | 분류 경계 지도 그리기 — 이차 커널 · 가우스 커널 · SVM 넷째 | grid.py · shapes.py · kernels.py · gamma.py · 테스트 5개 |
 | [26-1](26-1/) | 정답 없이 묶기 — k-means를 넘파이로 · 붙이기와 옮기기 | customers.py · look.py · kmeans.py · steps.py · groups.py · 테스트 5개 |
+| [26-2](26-2/) | k는 몇 개? 시작점이 답을 바꿔요 — 팔꿈치 방법 · 여러 번 돌리기 | elbow.py · shop2.py · seeds.py · start.py · restart.py · 테스트 5개 |
 
 ## 라이선스
 
